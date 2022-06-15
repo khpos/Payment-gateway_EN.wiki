@@ -25,8 +25,6 @@
 
 ### :triangular_ruler: Tools & how-to
 1. [Payment method presentation](Payment-method-presentation)
-1. [Merchant Logo](Merchant-Logo)
-1. [Colour scheme](Colour-scheme)
 
 ### :pager: API extensions
 1. [Extensions concept](Extensions-concept)
