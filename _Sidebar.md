@@ -33,8 +33,6 @@
 1. [Exact date and time of transaction authorization](Exact-date-and-time-of-transaction-authorization)
 1. [Card data for OneClick Payment](Card-data-for-OneClick-Payment)
 1. [Card data for Basic Payment](Card-data-for-Basic-Payment)
-1. [Tokenization](Tokenization)
-1. [Customer validation code](Customer-validation-code)
 
 ### :wrench: Frequently Asked Questions
 1. [Payment methods and processing FAQ](Payment-methods-and-processing-FAQ)
