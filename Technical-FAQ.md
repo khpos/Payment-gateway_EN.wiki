@@ -1,0 +1,107 @@
+
+## I am getting http status 401 (Unauthorized) when calling the eAPI
+
+In most of the cases, the reason is a wrong signature. The most common mistakes are:
+
+- the string for calculation of the signature is incorrect or the signature calculation algorithm is wrong. For more detailes please visit the section describing [Integration and API security](Integration-and-API-security)
+- an incorrect private key is used for the request signature (i.e. integration and production environment key mismatch)
+- In case of the operation ‘payment/init’ specifically the parameter ‘closePayment’ the normally allowed values ‘true’ or ‘false’ are not used but instead (for php) value ‘1’ or ‘0’ is applied
+
+
+## What algorithm do I need to create and verify the signature?
+
+To create and verify signature it is required to use an algorithm based on SHA-256. For example, in Java for initiation of class `java.security.Signature` apply the algorithm "SHA256withRSA", in PHP apply "OPENSSL_ALGO_SHA256" algorithm for `openssl_sign()` and `openssl_verify()` functions.
+
+[Example of crypto operations in Java](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/java/eAPI-v10-connector/src/main/java/cz/monetplus/mips/eapi/v10/service/CryptoServiceImpl.java)
+
+[Example of crypto operations in .NET](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+
+## How many items can be included in the cart?
+
+The eAPI v1.0 requires at least one (e.g.”credit top-up) and maximum two cart (e.g. “mobile phone” and “shipping costs”) items. Future versions will introduce a new cart with broader options. 
+
+## I am receiving response code 900 when calling payment/init operation
+
+Please pay attention to using the correct format of the cart items. The payment gateway expects a list of items for the parameter `cart`, i.e. the items must be enclosed in `[` and `]`, even if the cart contains only a single item.
+
+correct format: 
+```
+"cart":[ { "name":"Reservation", "quantity":1, "amount":10000 } ]
+```
+
+Incorrect format: 
+```
+"cart": { "name":"Reservation", "quantity":1, "amount":10000 }
+```
+
+## How to load the public key in PEM format?
+
+The public key of the payment gateway is distributed in the text PEM format. Please use the following examples for initiation:
+
+### JAVA
+
+```
+String publicKeyFileName = "test.pub";
+String content = FileUtils.readFileToString(new File(publicKeyFileName));
+content = StringUtils.remove(content, "-----BEGIN PUBLIC KEY-----");
+content = StringUtils.remove(content, "-----END PUBLIC KEY-----");
+X509EncodedKeySpec keySpec = new X509EncodedKeySpec(Base64.decodeBase64(content));
+KeyFactory keyFactory = KeyFactory.getInstance("RSA");
+PublicKey publicKey = keyFactory.generatePublic(keySpec);
+```
+
+### PHP
+
+```
+$publicKeyFileName = "test.pub";
+$fp = fopen ($publicKeyFileName, "r" );
+if (! $fp) {
+    throw new Exception ( "Public key " . $publicKeyFileName . " not found" );
+}
+$content = fread ($fp, filesize ( $publicKeyFileName ) );
+fclose ( $fp );
+$publicKey = openssl_get_publickey ( $content );
+```
+
+### .NET
+
+Example of sign() and verify() operations [in this snippet](https://github.com/khps/paymentgateway/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
+
+## The payment/process call returns http status 404, not found
+
+Operation [`payment/process`](Basic-Methods#payment-process-operation) is called using the `GET` method. Please make sure that the last portion of the URL - `signature` parameter - is "URL encoded". The signature is transmitted to the gateway as Base64 encoded, therefore it can contain the `/` character. The payment gateway will not accept an incorrectly formatted request (as it can not load the `signature`).
+
+## What time zone should be used for dttm parameter?
+Please use [`CET/CEST` timezone](API-Integration#dttm-validation). The same settings are used in responses sent from the payment gateway. The main benefit for the merchant is easier tracking of sent requests. This parameter is primarily used for signature computing.
+
+## What encoding should be used in JSON requests?
+Please use UTF-8 encoding in JSON requests in eAPI calls.
+
+## The payment configuration is not successful due to a SSL error?
+It is possible, that you are using unsupported/old version of openssl or possibly cryptographic protocols SSL v2/v3, TLS v1.0  or TLS v1.1. If you encounter the SSL error then it is recommended that you update the OpenSSL version with support of TLS v1.2.
+```
+reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
+```
+
+## The payment configuration is not successful due to an untrusted certificate used in communication with API.
+
+The merchant server, where the merchant shop runs, communicates with eAPI via URL address `https://api.khpos.hu`. This site is secured via the https protocol. For the integration the merchant on the e-shop side only needs to specify the payment gateway address, however, dependent on the technology used (for example Java), an additional configuration has to be applied by adding certificates, which are provided for `https://api.khpos.hu` into so called *truststore* file. This ensures that on the e-shop side, during the establishment of the secure connection with `https://api.khpos.hu` the e-shop should be trusting this server. The implementation of the trusted certificates is decided by the programmer of the third party application. Our recommendation is to use this integration for security reasons.
+Certificate for `https://api.khpos.hu` is generated for a limited time period. The certificate validity and exchange process is described in the next section _Certificate exchange_.
+
+In case of any problems with connectivity with `https://api.khpos.hu`is is required to download a new certificate from [https://api.khpos.hu](https://api.khpos.hu/api)including all CA certificates, which are used for signing of the new certificate. This new certificate including the CA certificates then has to be added to the truststore file (for example, Java).
+ 
+The requirement for adding one or more certificates into the truststore is determined by the specific configuration of each system, on which the merchant’s e-shop runs. It is possible that the system that operates the merchant’s e-shop uses, in case of Java technology, default *cacerts* file, where the root certificates are stored during the installation of the Java package. In this case there might not be any modifications required (the new certificate for `https://api.khpos.hu` is already signed using the certificate of the certification authority, which is signed by the root certificate already saved in the *cacerts* file. The root certificate for both the original and also the new certificate for `https://api.khpos.hu` is the same). It is required though to have the updated JAVA package, which contains the current CA certificates.
+
+
+### Certificate exchange [https://api.khpos.hu](https://api.khpos.hu/api)
+
+This is relevant for customers who have implemented verification of the trusted certificates on [https://api.khpos.hu](https://api.khpos.hu/api).
+
+The validity date of the server certificate expires on Monday 23. June 2022. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
+
+The current certificate can be found on [https://api.khpos.hu](https://api.khpos.hu/api).
+
+
+
+## Generated key cannot be downloaded in Safari browser
+Generated key from [keygen application]https://pay.khpos.hu/keygen/) is not automatically downloaded in older versions of Safari browser. The key is only displayed in the browser. Should you be unable to update Safari, we recommend storing the key manually using ⌘+S.
