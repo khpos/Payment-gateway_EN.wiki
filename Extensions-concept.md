@@ -1,7 +1,3 @@
-Wiki page name: Extensions concept
-Permalink: [Extensions concept](Extensions-concept)
-
-
 
 The payment gateway supports "extensions" in version     1.0. Extensions will help you retrieve additional parameters that might be interesting for your use-cases, but would rather bother other merchants. Extensions are independent and you can use multiple extensions at the same moment in time. Please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu) for activation of particular extensions.
 
