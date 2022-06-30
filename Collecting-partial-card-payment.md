@@ -1,7 +1,3 @@
-Wiki page name: Collecting partial card payment
-Permalink: [Collecting partial card payment](Collecting-partial-card-payment)
-
-
 
 The payment gateway allows you to charge the customer a lower amount than the amount authorised and authenticated at the time of payment. The authorised amount is blocked on the customer's account for 7 days, i.e. payment is guaranteed for the merchant for this period.
 
