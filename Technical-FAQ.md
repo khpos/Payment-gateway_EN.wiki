@@ -97,7 +97,7 @@ The requirement for adding one or more certificates into the truststore is deter
 
 This is relevant for customers who have implemented verification of the trusted certificates on [https://api.khpos.hu](https://api.khpos.hu/api).
 
-The validity date of the server certificate expires on Monday 22. June 2023. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
+The validity date of the server certificate expires on 22. June 2023. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
 
 The current certificate can be found on [https://api.khpos.hu](https://api.khpos.hu/api).
 
