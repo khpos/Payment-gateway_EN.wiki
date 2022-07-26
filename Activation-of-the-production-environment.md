@@ -54,9 +54,9 @@ The following tests are performed on the integration environment (`https://[api.
 1. check the signature of the response (using the key for the integration environment)
 1. in the returned JSON response - check `resultCode` (0), `paymentStatus` (5)
 
-## Confirm the execution of all test cases and submit for review
+## Execution of all test cases and ask for review
 
-As soon as you are done with all the scenarios, please confirm the completion in email to pos support [vpos_khpos@kh.hu](mailto:vpos_khpos@kh.hu). This confirmation will submit your test cases for account readiness review. 
+As soon as you are done with all the scenarios, please confirm the completion in email to pos support [vpos_khpos@kh.hu](mailto:vpos_khpos@kh.hu). K&H Payment services support will check your test your integration as well.  
 
 ## Activation of the production payment gateway
 
