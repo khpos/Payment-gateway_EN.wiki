@@ -5,7 +5,7 @@ Permalink: [Payment method presentation](Payment-method-presentation)
 
 Please place the acceptance marks of Visa, Mastercard on your checkout page. None of the acceptance marks shall be larger than the other. Please do not use PNG files at higher resolutions than provided. Should you need a custom size of the acceptance marks, please make your custom size from the vector files, or use SVG directly on your website.
 
-Apple Pay & Google Pay wallets, have their own logos and rules.
+Apple Pay & Google Pay wallets have their own logos and rules.
 
 ## Payment cards (Visa, Mastercard, Diners Club)
 
