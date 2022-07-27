@@ -7,7 +7,7 @@ The payment gateway knows the *public key*, which can be used to verify whether 
 [[img/en_HU/keys-concept-en.png | height=718px]]
 
 
-**Test key generation** Tools for test key generation are available at the [Test environment key generation tool] (https://sandbox.khpos.hu/keygen). The merchant downloads a JavaScript application containing the key generator to the merchant’s website. The generator wizard will perform the following steps:
+**Test key generation** Tools for test key generation are available at the [Test environment key generation tool](https://sandbox.khpos.hu/keygen). The merchant downloads a JavaScript application containing the key generator to the merchant’s website. The generator wizard will perform the following steps:
 
  1. It will request the payer to enter the merchantID and registered e-mail address;
  2. It will check on the payment gateway whether the merchant is registered and in which phase the registration is;
@@ -24,9 +24,9 @@ The payment gateway knows the *public key*, which can be used to verify whether 
 >
 > 3DS authentication and payment authorization are processed against a simulator, the rest of payment gateway functionality including eAPI and user interface is identical to the production environment. The merchant can test redirecting from the e-shop to the payment gateway and back (parameters exchange) as well as checking a user interface of the payment gateway - merchant's logo, contact details, cart content or custom colour scheme.
 
-**Approval** - After the integration process has been completed, the merchant notifies the bank and does a series of [prescribed tests](Activation-of-the-production-environment). The bank will verify their result against the records of the test iGateway. If the answer is affirmative, the merchant is activated.  
+**Approval** - After the integration process has been completed, the merchant does a series of [prescribed tests](Activation-of-the-production-environment) and notifies the K&H Payment services, who verify the integration quality, If the integration works properly, the merchant is activated.  
 
-**Live key generation** - At this moment, the merchant may generate new, live keys which will be used for the operating environment. The merchant uses the production key generator available at the [PROD environment key generator tool] (https://pay.khpos.hu/keygen)), which works as follows:
+**Live key generation** - At this moment, the merchant may generate new, live keys which will be used for the operating environment. The merchant uses the production key generator available at the [PROD environment key generator tool](https://pay.khpos.hu/keygen), which works as follows:
 
  1. It will request the payer to enter the merchantID and a registered e-mail address;
  2. It will check on the payment gateway whether the merchant is registered and in which phase the registration is;
