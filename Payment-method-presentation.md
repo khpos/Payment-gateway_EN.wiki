@@ -10,6 +10,7 @@ Apple Pay & Google Pay wallets have their own logos and rules.
 ## Payment cards (Visa, Mastercard, Diners Club)
 
 [[img/shared/mastercard/mastercard-logo.png | height=30px]]  [[img/shared/visa/visa-logo.png | height=30px]]  
+
 Icon packs contain the following logos:
 * Mastercard
 * Maestro
