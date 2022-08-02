@@ -14,7 +14,7 @@ To create and verify signature it is required to use an algorithm based on SHA-2
 
 [Example of crypto operations in Java](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
 
-[Example of crypto operations in .NET](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+[Example of crypto operations in .NET](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KHGatewayExampleSnippet.cs)
 
 ## How many items can be included in the cart?
 
