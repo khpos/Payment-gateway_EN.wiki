@@ -65,7 +65,7 @@ $publicKey = openssl_get_publickey ( $content );
 
 ### .NET
 
-Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KhposGatewayExampleSnippet.cs).
+Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
 
 ## The payment/process call returns http status 404, not found
 
