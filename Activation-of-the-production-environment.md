@@ -60,7 +60,7 @@ As soon as you are done with all the scenarios, please confirm the completion in
 
 ## Activation of the production payment gateway
 
-After checking the successful completion of the tests, we will inform you about the activation of the production environment. From now on, you can make actual payments and collect money from customers. Don't forget to reconfigure the payment gateway call from the integration environment (`https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`) to the production payment gateway (`https://api.[khpos.hu](http://api.khpos.hu/)`).
+After checking the successful completion of the tests, we will inform you about the activation of the production environment. From now on, you can make actual payments and collect money from customers. Don't forget to reconfigure the payment gateway call from the integration environment (`https://api.sandbox.khpos.hu`) to the production payment gateway (`https://api.khpos.hu`).
 
 ## Production test
 
