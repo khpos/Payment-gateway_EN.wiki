@@ -2,7 +2,7 @@ To transition from an integration to a production environment, the merchant must
 
 ⚠️ If you are interested in the way how to test during development within an integration environment, please check out [use of test cards and simulating various transaction scenarios](Test-cards-and-credentials). These cards are not usable in a production environment.
 
-The following tests are performed on the integration environment (`https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`). These tests differ from the free tests you performed during development only by the use of specific card numbers.
+The following tests are performed on the integration environment (`https://api.sandbox.khpos.hu`). These tests differ from the free tests you performed during development only by the use of specific card numbers.
 
 ## Communication test - echo (GET)
 
