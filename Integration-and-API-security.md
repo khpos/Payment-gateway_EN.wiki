@@ -20,7 +20,7 @@ The payment gateway knows the *public key*, which can be used to verify whether 
 
 > **Integration environment (for testing)**
 >
-> For testing and integration of the e-shop to the payment gateway eAPI the merchant should use the integration environment (sandbox) available at `https://[api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/)`.
+> For testing and integration of the e-shop to the payment gateway eAPI the merchant should use the integration environment (sandbox) available at [https://api.sandbox.khpos.hu](http://api.sandbox.khpos.hu/).
 >
 > 3DS authentication and payment authorization are processed against a simulator, the rest of payment gateway functionality including eAPI and user interface is identical to the production environment. The merchant can test redirecting from the e-shop to the payment gateway and back (parameters exchange) as well as checking a user interface of the payment gateway - merchant's logo, contact details, cart content or custom colour scheme.
 
