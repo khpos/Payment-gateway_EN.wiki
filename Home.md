@@ -57,7 +57,7 @@ For a new implementation, we recommend that you always choose the latest availab
 | Function | Call | 1.0 
 |:---|:---:|:---:
 | Basic payment |`payment/init`|✔️
-| OneClick payment |`payment/oneclick`|✔️
+| OneClick payment |`oneclick/init`|✔️
 | Apple Pay |`applepay/init`|✔️
 | Google Pay |`googlepay/init`|✔️
 | Transaction reversal |`payment/reverse`|✔️
