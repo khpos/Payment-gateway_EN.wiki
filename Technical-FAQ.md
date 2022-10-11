@@ -104,4 +104,4 @@ The current certificate can be found on [https://api.khpos.hu](https://api.khpos
 
 
 ## Generated key cannot be downloaded in Safari browser
-Generated key from [keygen application]https://pay.khpos.hu/keygen/) is not automatically downloaded in older versions of Safari browser. The key is only displayed in the browser. Should you be unable to update Safari, we recommend storing the key manually using ⌘+S.
+Generated key from [keygen application](https://pay.khpos.hu/keygen/) is not automatically downloaded in older versions of Safari browser. The key is only displayed in the browser. Should you be unable to update Safari, we recommend storing the key manually using ⌘+S.
