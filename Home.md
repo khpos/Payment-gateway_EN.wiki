@@ -68,5 +68,5 @@ For a new implementation, we recommend that you always choose the latest availab
 ## Documentation updates and improvements
 
 | Date| Changes
-|:---:|:---:
+|:---:|:---
 | 13.10.2022 | Removed unused/not-needed `echo/customer` operation and `customerId` and `customerCode` parameters
