@@ -167,7 +167,6 @@ The parameters in **bold** are mandatory for calls.
 |**resultCode**|*Number*|The result of the operation, [see list](API-integration#operation-return-code).
 |**resultMessage**|*String*|Text description of the operation result.
 |paymentStatus|*Number*|Payment status, see [payment lifecycle](Payment-lifecycle#trx-life-cycle).
-|customerCode|*String*|Custom payment code for delivery to the customer. Returns only in the response for `payOperation` set to `customPayment` and only if the payment is in the *Payment created* (1) state.
 |statusDetail|*String*|The detailed status of the payment contains, for example, the reason for the payment being rejected, see [description](Payment-lifecycle#status-detail).
 |**signature**|*String*|Response signature, encoded in BASE64.
 
@@ -182,19 +181,6 @@ The parameters in **bold** are mandatory for calls.
   "resultCode": 0,
   "resultMessage":"OK",
   "paymentStatus": 1,
-  "signature":"base64-encoded-response-signature"
- }
-```
-
-***Example for return values for the payment/init operation -- a successful custom-made payment:***
-```JSON
-{
-  "payId":"ff41e84b7e33@HA",
-  "dttm":"20220125131601",
-  "resultCode": 0,
-  "resultMessage":"OK",
-  "paymentStatus": 1,
-  "customerCode": "E61EC8",
   "signature":"base64-encoded-response-signature"
  }
 ```
