@@ -64,5 +64,9 @@ For a new implementation, we recommend that you always choose the latest availab
 | Manually send the transaction to clearing & Collect partial payment  |`payment/close`|✔️ 
 | Transaction refund |`payment/refund`|✔️
 | Checking the gateway availability |`echo`|✔️
-| Checking the customer |`echo/customer`|✔️
 
+## Documentation updates and improvements
+
+| Date| Changes
+|:---:|:---:
+| 13.10.2022 | Removed unused/not-needed `echo/customer` operation and `customerId` and `customerCode` parameters
