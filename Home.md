@@ -60,6 +60,7 @@ For a new implementation, we recommend that you always choose the latest availab
 | OneClick payment |`oneclick/init`|✔️
 | Apple Pay |`applepay/init`|✔️
 | Google Pay |`googlepay/init`|✔️
+| Check payment status |`payment/status`|✔️
 | Transaction reversal |`payment/reverse`|✔️
 | Manually send the transaction to clearing & Collect partial payment  |`payment/close`|✔️ 
 | Transaction refund |`payment/refund`|✔️
