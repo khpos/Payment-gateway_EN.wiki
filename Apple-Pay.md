@@ -55,7 +55,7 @@ In addition to the integration with the payment gateway, it is necessary to regi
 1. Go to "Certificates, Identifiers & Profiles"
 1. Register a new Merchant ID in the "Identifiers / Merchant IDs" section
  
-### "Apple Pay Payment Processing Certificate" request initiation in K&H POS24
+### "Apple Pay Payment Processing Certificate" request initiation in K&H POS 24
  
 1. Log in to [K&H POS 24](https://manage.khpos.hu) and go to the "Payment Gateways" section.
 1. Search for the appropriate payment gateway to be registered with Apple Pay.
