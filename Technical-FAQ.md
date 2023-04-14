@@ -12,9 +12,9 @@ In most of the cases, the reason is a wrong signature. The most common mistakes 
 
 To create and verify signature it is required to use an algorithm based on SHA-256. For example, in Java for initiation of class `java.security.Signature` apply the algorithm "SHA256withRSA", in PHP apply "OPENSSL_ALGO_SHA256" algorithm for `openssl_sign()` and `openssl_verify()` functions.
 
-[Example of crypto operations in Java](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
+[Example of crypto operations in Java](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/java/eAPI-v10-hu-connector/src/main/java/cz/monetplus/mips/eapi/v10hu/service/CryptoServiceImpl.java)
 
-[Example of crypto operations in .NET](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs)
+[Example of crypto operations in .NET](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/dotNET/KHGTWDemo/KHGatewayClientExample/Security/Crypto.cs)
 
 ## How many items can be included in the cart?
 
@@ -65,7 +65,7 @@ $publicKey = openssl_get_publickey ( $content );
 
 ### .NET
 
-Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_EN/blob/master/examples/eAPI%20v1.0/dotNET/KhpsGatewayExampleSnippet.cs).
+Example of sign() and verify() operations [in this snippet](https://github.com/khpos/Payment-gateway_EN/blob/main/examples/eApi%20v1.0/dotNET/KHGTWDemo/KHGatewayClientExample/Security/Crypto.cs).
 
 ## The payment/process call returns http status 404, not found
 
