@@ -56,7 +56,7 @@ The following tests are performed on the integration environment (`https://api.s
 
 ## Execution of all test cases and ask for review
 
-As soon as you are done with all the scenarios, please confirm the completion in email to pos support [vpos_khpos@kh.hu](mailto:vpos_khpos@kh.hu). K&H Payment services support will check your test your integration as well.  
+As soon as you are done with all the scenarios, please confirm the completion in email to pos support [vpos_khpos@kh.hu](mailto:vpos_khpos@kh.hu). K&H Payment services support will check your test integration as well.  
 
 ## Activation of the production payment gateway
 
