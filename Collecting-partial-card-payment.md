@@ -22,5 +22,5 @@ It is available for these payment methods
 * [Apple Pay](Apple-Pay)
 * [Google Pay](Google-Pay)
 
-Supported API version is 1.0
+Supported API version is 1.0.
 
