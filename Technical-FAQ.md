@@ -72,12 +72,15 @@ Example of sign() and verify() operations [in this snippet](https://github.com/k
 Operation [`payment/process`](Basic-Methods#payment-process-operation) is called using the `GET` method. Please make sure that the last portion of the URL - `signature` parameter - is "URL encoded". The signature is transmitted to the gateway as Base64 encoded, therefore it can contain the `/` character. The payment gateway will not accept an incorrectly formatted request (as it can not load the `signature`).
 
 ## What time zone should be used for dttm parameter?
+
 Please use [`CET/CEST` timezone](API-Integration#dttm-validation). The same settings are used in responses sent from the payment gateway. The main benefit for the merchant is easier tracking of sent requests. This parameter is primarily used for signature computing.
 
 ## What encoding should be used in JSON requests?
+
 Please use UTF-8 encoding in JSON requests in eAPI calls.
 
 ## The payment configuration is not successful due to a SSL error?
+
 It is possible, that you are using unsupported/old version of openssl or possibly cryptographic protocols SSL v2/v3, TLS v1.0  or TLS v1.1. If you encounter the SSL error then it is recommended that you update the OpenSSL version with support of TLS v1.2.
 ```
 reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
@@ -104,6 +107,7 @@ The current certificate can be found on [https://api.khpos.hu](https://api.khpos
 
 
 ## Generated key cannot be downloaded in Safari browser
+
 Generated key from [keygen application](https://pay.khpos.hu/keygen/) is not automatically downloaded in older versions of Safari browser. The key is only displayed in the browser. Should you be unable to update Safari, we recommend storing the key manually using ⌘+S.
 
 ## The 3DS SDK throws an error with the Error Code 1310, and Error Message "Failed verification of certificate chain from acsSignedContent" on the sandbox environment
