@@ -1,12 +1,10 @@
-
 ## I am getting http status 401 (Unauthorized) when calling the eAPI
 
 In most of the cases, the reason is a wrong signature. The most common mistakes are:
 
 - the string for calculation of the signature is incorrect or the signature calculation algorithm is wrong. For more detailes please visit the section describing [Integration and API security](Integration-and-API-security)
 - an incorrect private key is used for the request signature (i.e. integration and production environment key mismatch)
-- In case of the operation ‘payment/init’ specifically the parameter ‘closePayment’ the normally allowed values ‘true’ or ‘false’ are not used but instead (for php) value ‘1’ or ‘0’ is applied
-
+- In case of the operation `payment/init` specifically the parameter `closePayment` the normally allowed values `true` or `false` are not used but instead (for php) value `1` or `0` is applied
 
 ## What algorithm do I need to create and verify the signature?
 
@@ -25,11 +23,13 @@ The eAPI v1.0 requires at least one (e.g.”credit top-up) and maximum two cart 
 Please pay attention to using the correct format of the cart items. The payment gateway expects a list of items for the parameter `cart`, i.e. the items must be enclosed in `[` and `]`, even if the cart contains only a single item.
 
 correct format: 
+
 ```
 "cart":[ { "name":"Reservation", "quantity":1, "amount":10000 } ]
 ```
 
 Incorrect format: 
+
 ```
 "cart": { "name":"Reservation", "quantity":1, "amount":10000 }
 ```
@@ -82,6 +82,7 @@ Please use UTF-8 encoding in JSON requests in eAPI calls.
 ## The payment configuration is not successful due to a SSL error?
 
 It is possible, that you are using unsupported/old version of openssl or possibly cryptographic protocols SSL v2/v3, TLS v1.0  or TLS v1.1. If you encounter the SSL error then it is recommended that you update the OpenSSL version with support of TLS v1.2.
+
 ```
 reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshake failure
 ```
@@ -95,16 +96,13 @@ In case of any problems with connectivity with `https://api.khpos.hu` is is requ
  
 The requirement for adding one or more certificates into the truststore is determined by the specific configuration of each system, on which the merchant’s e-shop runs. It is possible that the system that operates the merchant’s e-shop uses, in case of Java technology, default *cacerts* file, where the root certificates are stored during the installation of the Java package. In this case there might not be any modifications required (the new certificate for `https://api.khpos.hu` is already signed using the certificate of the certification authority, which is signed by the root certificate already saved in the *cacerts* file. The root certificate for both the original and also the new certificate for `https://api.khpos.hu` is the same). It is required though to have the updated JAVA package, which contains the current CA certificates.
 
-
 ### Certificate exchange [https://api.khpos.hu](https://api.khpos.hu/api)
 
 This is relevant for customers who have implemented verification of the trusted certificates on [https://api.khpos.hu](https://api.khpos.hu/api).
 
-The validity date of the server certificate expires on 22. June 2023. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
+The validity date of the server certificate expires on June 22, 2023. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
 
 The current certificate can be found on [https://api.khpos.hu](https://api.khpos.hu/api).
-
-
 
 ## Generated key cannot be downloaded in Safari browser
 
@@ -112,7 +110,7 @@ Generated key from [keygen application](https://pay.khpos.hu/keygen/) is not aut
 
 ## The 3DS SDK throws an error with the Error Code 1310, and Error Message "Failed verification of certificate chain from acsSignedContent" on the sandbox environment
 
-To successfuly test the authentication using 3DS SDK on the sandbox (integration) environment it’s necessary to configure the following test Monet+ CA certificate within 3DS SDK. This certificate is used on the sandbox environment on the „issuer“ simulator side, the same certificate (for VISA and also for MasterCard cards) has to be used within 3DS SDK. The certificate serves to protect the exchanged data.
+To successfuly test the authentication using 3DS SDK on the sandbox (integration) environment it is necessary to configure the following test Monet+ CA certificate within 3DS SDK. This certificate is used on the sandbox environment on the „issuer“ simulator side, the same certificate (for VISA and also for MasterCard cards) has to be used within 3DS SDK. The certificate serves to protect the exchanged data.
 
 ```
 MIIDRTCCAi2gAwIBAgIJAJLLxUToqEONMA0GCSqGSIb3DQEBBQUAMDkxCzAJBgNVBAMMAmNhMQ4wDAY
