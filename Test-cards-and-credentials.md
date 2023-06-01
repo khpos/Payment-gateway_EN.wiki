@@ -66,7 +66,7 @@ The following combinations listed below enables to test payment verification wit
 | Card number | Description
 |:-:|---
 |**4407520211155310**|If you intend to limit your card acceptance to K&H cards only, please use this card for testing. All other cards will not be usable - you will receive the in-line validation error "merchant accepts K&H cards only" when entering the card to the gateway. 
-|**4550550001000207**|Designed for the card restriction test of cards issued in the Hungary. This card will be used during testing only by merchants who want to accept only cards issued in the Hungary. The card simulates a card issued in another European country. 
+|**4550550001000207**|Designed for the card restriction test of cards issued in Hungary. This card will be used during testing only by merchants who want to accept only cards issued in Hungary. The card simulates a card issued in another European country. 
 |**4543320001000205**|Simulates card issued outside of Europe. Use this card in case you want to test acceptance limitation to cards issued only in Europe. This card simulates a card issued in the USA. 
 
 ## Transaction Authorization Rules
