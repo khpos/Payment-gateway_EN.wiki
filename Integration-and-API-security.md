@@ -26,7 +26,7 @@ The payment gateway knows the *public key*, which can be used to verify whether 
 
 **Approval** - After the integration process has been completed, the merchant does a series of [prescribed tests](Activation-of-the-production-environment) and notifies the K&H Payment services, who verify the integration quality, If the integration works properly, the merchant is activated.  
 
-**Live key generation** - At this moment, the merchant may generate new, live keys which will be used for the operating environment. The merchant uses the production key generator available at the [PROD environment key generator tool](https://pay.khpos.hu/keygen), which works as follows:
+**Live key generation** - At this moment, the merchant may generate new, live keys which will be used for the operating environment. The merchant uses the production key generator available at the [PROD environment key generator tool](https://pay.khpos.hu/keygen) and key generation process is described detailed here: [Key generation](https://github.com/khpos/Payment-gateway_EN/wiki/Generating-a-key), which works as follows:
 
  1. It will request the payer to enter the merchantID and a registered e-mail address;
  2. It will check on the payment gateway whether the merchant is registered and in which phase the registration is;
