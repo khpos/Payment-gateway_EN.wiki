@@ -7,7 +7,7 @@ The payment gateway knows the *public key*, which can be used to verify whether 
 [[img/en_HU/keys-concept-en.png | height=718px]]
 
 
-**Test key generation** Tools for test key generation are available at the [Test environment key generation tool](https://sandbox.khpos.hu/keygen) and key generation process is described detailed here: [Key generation](https://github.com/khpos/Payment-gateway_EN/wiki/Generating-a-key). The generator wizard will perform the following steps:
+**Test key generation** Tools for test key generation are available at the [Test environment key generation tool](https://sandbox.khpos.hu/keygen) and key generation process is described detailed here: [Key generation](Generating-a-key). The generator wizard will perform the following steps:
 
  1. It will request the payer to enter the merchantID (Merchant ID is vPOS Terminal ID / Gateway ID. (eg. M1TEST1234)) and registered e-mail address;
  2. It will check on the payment gateway whether the merchant is registered and in which phase the registration is;
