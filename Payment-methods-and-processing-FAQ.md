@@ -60,7 +60,7 @@ Sure. By contracting ask for our txt - or cvs file format, what merchant can dow
 
 ### Can we pre-authorize the transaction and debit the funds from the customer's account only when we ship the goods?
 
-Yes. You can flag each individual transaction to automatically transfer the money at the end of the day or later. If you choose to transfer the money later, you need to complete the transaction within 7 days using the eAPI from your shop backend.
+Yes. You can flag each individual transaction to automatically transfer the money at the end of the day or later. If you choose to transfer the money later, you need to complete the transaction within 3 days using the eAPI from your shop backend.
 
 ### The customer complains that she/he can not pay online on your gateway. What could be the issue?
 
