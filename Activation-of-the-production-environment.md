@@ -60,7 +60,13 @@ As soon as you are done with all the scenarios, please confirm the completion in
 
 ## Activation of the production payment gateway
 
-After checking the successful completion of the tests, we will inform you about the activation of the production environment. From now on, you can make actual payments and collect money from customers. Don't forget to reconfigure the payment gateway call from the integration environment (`https://api.sandbox.khpos.hu`) to the production payment gateway (`https://api.khpos.hu`).
+After checking the successful completion of the tests, we will inform you about the activation of the production environment. From now on, you can make actual payments and collect money from customers.  Don't forget to perform the following steps: 
+
+- reconfigure URL to the payment gateway API from the integration environment (`https://api.sandbox.khpos.hu`) to the production payment gateway (`https://api.khpos.hu`). 
+- check that the merchant's private key (used for request signing) is configured on the production environment 
+- check that the payment gateway's [public key](https://github.com/khpos/Payment-gateway_EN/tree/main/keys) (used for response signature verification) is configured on the production environment 
+- in case of applepay@shop is used by merchant the Apple Pay production configuration has to be used (i.e. merchantID, Apple Pay processing certificate etc., see description of [Apple Pay](https://github.com/khpos/Payment-gateway_EN/wiki/Apple-Pay) payment method) 
+- in case of googlepay@shop is used by merchant the Google Pay production configuration has to be used (see description of [Google Pay](https://github.com/khpos/Payment-gateway_EN/wiki/Google-Pay) payment method) 
 
 ## Production test
 
