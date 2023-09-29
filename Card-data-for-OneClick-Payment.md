@@ -1,6 +1,6 @@
 This [extension](Extensions-concept) returns to the merchant an information related to the OneClick payment Template in addition to the [`payment/status`](Basic-Methods#payment-status-operation) or [`oneclick/echo`](Methods-for-OneClick-Payment#oneclick-echo-operation) response. In case the payment transaction used to set up the OneClick payment Template was successfully authorised, this extension returns masked card number and expiration.
 
-This extension is not available in the basic setup. Please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu) for activation of the extension for your merchant account. 
+This extension is in the basic setup.  
 
 #### Extension parameters in payment/status and oneclick/echo response
 
