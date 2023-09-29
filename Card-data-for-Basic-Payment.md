@@ -1,6 +1,4 @@
-This [extension](Extensions-concept) returns to the merchant new information related to the authorized payment in addition to the [`payment/status`](Basic-Methods#payment-status-operation) response. In case the payment transaction was successfully authorised, this extension returns masked card number and expiration.
-
-This extension is not available in the basic setup. Please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu)for activation of the extension for your merchant account. 
+This [extension](Extensions-concept) returns to the merchant new information related to the authorized payment in addition to the [`payment/status`](Basic-Methods#payment-status-operation) response. In case the payment transaction was successfully authorised, this extension returns masked card number and expiration. This extension is in the basic setup.
 
 #### Extension parameters in payment/status response
 
