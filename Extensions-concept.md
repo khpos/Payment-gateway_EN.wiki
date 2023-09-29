@@ -1,5 +1,5 @@
 
-The payment gateway supports "extensions" in version     1.0. Extensions will help you retrieve additional parameters that might be interesting for your use-cases, but would rather bother other merchants. Extensions are independent and you can use multiple extensions at the same moment in time. Please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu) for activation of particular extensions.
+The payment gateway supports "extensions" in version     1.0. Extensions will help you retrieve additional parameters that might be interesting for your use-cases, but would rather bother other merchants. Extensions are independent and you can use multiple extensions at the same moment in time. Extensions are activated. 
 
 Technically speaking, extensions are more flexible than changes to the core API structure because extensions do not impact the cryptographic signing of core API operations. Each extension has its own signature, i.e. the gateway validates merchants' requests and so should the merchant validate the responses. 
 
