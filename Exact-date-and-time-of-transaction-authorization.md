@@ -3,7 +3,7 @@
 
 This [extension](Extensions-concept) returns to merchant new information of date and time of transaction creation and authorization and settlement date in addition to [`payment/status`](Basic-Methods#payment-status-operation) response. 
 
-This extension is not available in the basic setup. Please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu) for activation of the extension for your merchant account.
+This extension is in the basic setup.
 
 ### Transaction creation date
 
