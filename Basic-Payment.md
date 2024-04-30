@@ -2,7 +2,9 @@ Payment at the payment gateway is the basic and easiest way to pay at K&H Paymen
 
 ## Payment methods
 
-After redirecting to the payment gateway, the customer can pay either with a payment card (enter its data - number, validity and CVC code), or choose [Apple Pay](Apple-Pay) wallet. The choice of payment methods depends on the contract settings. If you feel that something is wrong or you want to offer your customers more payment methods, please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu). 
+After redirecting to the payment gateway, the customer can pay either with a payment card (enter its data - number, validity and CVC code), or choose [Apple Pay](Apple-Pay) / [Google Pay](Google-Pay) wallets. The choice of payment methods depends on the contract settings. If you feel that something is wrong or you want to offer your customers more payment methods, please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu). 
+
+If you open the payment gateway in a mobile application (Android / iOS), do not use WebView technology. For the full functioning of the payment gateway page in the application, use technologies that enable a fully functional and native display of the browser. We recommend [Chrome Custom Tabs](https://developer.chrome.com/docs/android/custom-tabs/) for Android, [SFSafariViewController](https://developer.apple.com/documentation/safariservices/sfsafariviewcontroller) for iOS.
 
 ## Payment authentication
 
@@ -10,7 +12,7 @@ Card payment must be authenticated at the payment gateway using 3D Secure. After
 
 [Apple Pay](Apple-Pay) payment is verified using Touch ID, Face ID or Apple Watch.
 
-
+[Google Pay](Google-Pay) is also verified using Touch ID or Face ID. In the case of using a card stored in a Google account (not in an Android wallet), the payment will be additionally verified using 3D Secure.
 
 ## Choice of maximum time for payment
 
