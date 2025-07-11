@@ -90,7 +90,6 @@ reason: error:14077410:SSL routines:SSL23 _GET_SERVER_HELLO:sslv3 alert handshak
 ## The payment configuration is not successful due to an untrusted certificate used in communication with API.
 
 The merchant server, where the merchant shop runs, communicates with eAPI via URL address `https://api.khpos.hu`. This site is secured via the https protocol. For the integration the merchant on the e-shop side only needs to specify the payment gateway address, however, dependent on the technology used (for example Java), an additional configuration has to be applied by adding certificates, which are provided for `https://api.khpos.hu` into so called *truststore* file. This ensures that on the e-shop side, during the establishment of the secure connection with `https://api.khpos.hu` the e-shop should be trusting this server. The implementation of the trusted certificates is decided by the programmer of the third party application. Our recommendation is to use this integration for security reasons.
-Certificate for `https://api.khpos.hu` is generated for a limited time period. The certificate validity and exchange process is described in the next section _Certificate exchange_.
 
 In case of any problems with connectivity with `https://api.khpos.hu` is is required to download a new certificate from [https://api.khpos.hu](https://api.khpos.hu/api) including all CA certificates, which are used for signing of the new certificate. This new certificate including the CA certificates then has to be added to the truststore file (for example, Java).
  
@@ -100,9 +99,7 @@ The requirement for adding one or more certificates into the truststore is deter
 
 This is relevant for customers who have implemented verification of the trusted certificates on [https://api.khpos.hu](https://api.khpos.hu/api).
 
-The validity date of the server certificate expires on  April 15, 2026. A month ahead of this date the deadline for the server certificate exchange will be published. Please note that with the new certificates all superior CA certificates are also changed.
-
-The current certificate can be found on [https://api.khpos.hu](https://api.khpos.hu/api).
+The current certificate can be found on [https://api.khpos.hu](https://api.khpos.hu/api). The replacement of the certificate before its expiration is the merchant's responsibility; this includes the process of reconfiguring the certificate within the merchant's truststore.
 
 ## Generated key cannot be downloaded in Safari browser
 
