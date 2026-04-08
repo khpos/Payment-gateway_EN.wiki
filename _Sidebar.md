@@ -8,7 +8,7 @@
 1. [Payment Authentication](Payment-Authentication)
 1. [Basic Payment](Basic-Payment)
 1. [OneClick Payment](OneClick-Payment)
-1. [Custom payment - Pay by link]( Custom-payment - Pay by link)
+1. [Custom payment](Custom-payment)
 1. [Apple Pay](Apple-Pay)
 1. [Google Pay](Google-Pay)
 1. [Collecting partial card payment](Collecting-partial-card-payment)
