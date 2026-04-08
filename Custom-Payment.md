@@ -15,6 +15,8 @@ If you know how much a client should pay, you initiate a transaction on the paym
 
 When the customer opens a payment link, they see the payment gateway as if they were redirected from the e-shop. The customer can use all payment methods (i.e. choose between card and payment buttons directly on the gateway). Once the payment is completed, the customer is redirected to the e-shop which will then learn about the payment result. The payment link is active until its expiry date (max. 60 days, see above for setting up a payment) or payment of the transaction - whichever comes first. If the customer opens the payment link by chance or by mistake or the payment is declined, the payment link is still valid and the customer can return to the payment until the payment link expires.
 
+## Custom payment / Pay by link manual generation
+
 If you create the Custom payment / Pay by link manually in [K&H POS 24](https://manage.khpos.hu/) app, you can also choose a payment option without returning to the e-shop. This option is suitable if you have no system integrated with the payment gateway and the customer has nowhere to "return". You must then manually check the paid transactions in [K&H POS 24](https://manage.khpos.hu).
 
 ## Custom payment / Pay by link authentication
