@@ -1,3 +1,4 @@
+
 Custom payment / Pay by link allows the customer to pay on the payment gateway such purchases during which he/she does not go through the typical e-shop purchase process. **The merchant initiates the payment on the payment gateway. Consequently, the merchant obtains a payment link which is then delivered to the customer in the best way at this particular moment - by e-mail, SMS or as a QR code printed on the invoice.** After opening the payment link, the customer can pay with all payment methods active on the merchant‘s payment gateway.
 
 ## When should I use the Custom payment / Pay by link?
