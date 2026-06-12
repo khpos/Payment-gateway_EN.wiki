@@ -12,6 +12,42 @@
 |**Email sikeres tranzakcióról** 1. Sikeres tranzakció esetében kereskedő alkalmazása jelenítse meg a banki tranzakció sikerességét a webáruházba történő visszatéréskor . 2. Sikeres tranzakció esetében igazoló emailt kell küldeni a vásárló részére az alábbi kötelező elemekkel. - e-mail tartalma (pay_id, összeg (amount), valutanem (ccy), banki engedélyszám (auth code), kereskedő (elfogadó) cégszerű neve, kereskedő (elfogadó), internet címe, áru/szolgáltatás megnevezése)|**Email about successful transaction** 1.In case of a successful transaction, merchant application should display the success of the bank transaction when returning to the webshop. 2.In case of a successful transaction, a confirmation email will be sent to the customer with the following mandatory elements. - email content (pay_id, amount, currency (ccy), bank authorisation number (auth code), company name of merchant (acquirer), merchant (acquirer), internet address of the acquirer, description of goods/services).
 
 
+### Notification of Change in Refund Processing
+Dear Clients,
+
+Due to new rules introduced by the card associations, the way of refunds are processed is changing. Refunds will now be handled as online refunds (“Refunds”).
+
+Going forward, online refunds will be authorised directly by the card issuer—similar to a standard payment—meaning the authorisation happens at the moment the refund request is initiated. Previously, refunds were processed asynchronously as an “advice” message, meaning they could not be rejected by the issuer. The response you received did not reflect the actual outcome of the refund, so you had no real-time visibility into its final status.
+
+Under the new process, card issuers will also be able to notify cardholders through online banking or other tools when the refund request has been accepted. This will reduce the number of refund related enquiries and, in turn, decrease calls to both issuer and merchant call centres—ultimately improving customer satisfaction.
+
+After this project is deployed, we will be able to return the actual refund status to you (the merchant). If a refund is unsuccessful, you will be able to distinguish between a technical error and a merchant related (business) error.
+
+With these changes, customers will immediately know whether their online refund request has been approved or denied.
+
+Please note that customers may submit multiple refund attempts. If a request is denied due to technical reasons (e.g., temporary service unavailability, timeout, network issues), retrying is appropriate.
+
+If, however, the refund is denied for business reasons, additional attempts will not help. We therefore recommend making no more than one additional attempt in the case of a business error. If the second attempt is also denied, the refund must be handled outside the payment gateway.
+
+From the merchant’s perspective, the immediate decision provides clarity on the refund status, removes unnecessary manual steps, and reduces the risk of errors. This improves internal efficiency and speeds up dispute resolution, helping to maintain healthier cash flow.
+
+### How it worked until now
+Until now, you used the existing payment/refund method and received an immediate confirmation from the payment gateway (within milliseconds) that the request had been accepted for processing. You could check the refund status via a payment/status request. For the first refund, the status changed from 8 (settled) to 10 (returned) once the refund was processed.
+
+However, after the first refund, no further status change was available, so you could not verify whether additional refunds were actually processed.
+
+### What is changing
+When you call the payment/refund method, you will now wait slightly longer for the result since the request is processed by the card issuer.
+The gateway response will remain fast, but the final result will typically take 3–7 seconds, and in rare high load cases, up to 32 seconds.
+### ### Technical errors
+If the HTTP status code is between 500–599 and the resultCode is 900, this indicates a technical error.
+In such cases, retrying the refund is appropriate.
+The issue may be caused by temporary system unavailability or a connection interruption. We recommend retrying the refund request after a delay (e.g., after 1 hour).
+### ### Business errors
+If the HTTP status code is between 200–299 and the resultCode is 190, this indicates a business related error.
+These are usually issuer rejections, and historically, retries have also been rejected.
+Therefore, we recommend making only one additional attempt. If that attempt is also declined, you must resolve the refund outside the payment gateway.
+
 ### Can we accept EUR payments? 
 
 Sure. Incoming payments will be settled to your EUR account. Currencies and accounts are defined in the contract. If you need to make any changes to your account or service setup, please contact [saleskhpos@kh.hu](mailto:saleskhpos@kh.hu) or [khpos@kh.hu](mailto:khpos@kh.hu).
