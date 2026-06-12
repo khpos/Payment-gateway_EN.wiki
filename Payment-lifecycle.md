@@ -51,7 +51,7 @@ If the card payment is unsuccessful, the payer’s card payments are not doomed 
 **8) Payment settled** is the desired final status for the merchant. Everything was done, the transaction was put in the queue for settlement, the settlement was done and the money is on the way. This status if final, but the merchant can choose to cancel the transaction (e.g. the customer cancels the order, or the goods are returned within statutory time-limits), the **refund** operation may be triggered.
 
   
-**9) Refund processing** – If the merchant requests refund processing, the existing transaction gets into this status and the operation is in progress. Refund processing is approved by the bank on the basis of information provided by the merchant, this status may last for several days.
+**9) Refund processing** – If the merchant requests refund processing, the existing transaction gets into this status and the operation is in progress. Refund processing is approved by the bank on the basis of information provided by the merchant, this status may last for several days. ['For checking the changes in refund pls read FAQ'](https://github.com/khpos/Payment-gateway_EN/wiki/Payment-methods-and-processing-FAQ#notification-of-change-in-refund-processing)
 
 **10) Payment returned** – This phase is reached by the transaction life cycle after the refund was approved and after the transaction was made in reverse order to the payer.
 
